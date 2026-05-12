@@ -1,0 +1,3 @@
+﻿Suggested GitHub description:
+Flask + SQLAlchemy student CRUD lab with CSRF and bcrypt patterns.
+
